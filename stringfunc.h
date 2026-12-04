@@ -1,10 +1,12 @@
+
 #ifndef STRINGFUNC_H
 #define STRINGFUNC_H
 
+#include <wchar.h>
 
-int d1(void);
-int d24(void);
-int d37(void);
-int d41(void);
+void d1(const wchar_t *text);
+void d24(const wchar_t *text);
+void d37(const wchar_t *text);
+void d41(const wchar_t *text);
 
 #endif
